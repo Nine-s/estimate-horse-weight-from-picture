@@ -1,0 +1,5 @@
+center: back_middle
+scale_a: throat_base
+scale_b: tail_base
+min_lk: 0.3
+include_all_coords: False
